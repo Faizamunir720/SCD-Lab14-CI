@@ -1,0 +1,15 @@
+test_different_percentage (tests.test_discount.ImprovedTests.test_different_percentage) ... ok
+test_just_inside_limits (tests.test_discount.ImprovedTests.test_just_inside_limits) ... ok
+test_negative_percent (tests.test_discount.ImprovedTests.test_negative_percent) ... ok
+test_negative_price_current_contract (tests.test_discount.ImprovedTests.test_negative_price_current_contract) ... ok
+test_rounding (tests.test_discount.ImprovedTests.test_rounding) ... ok
+test_zero_price (tests.test_discount.ImprovedTests.test_zero_price) ... ok
+test_above_maximum (tests.test_discount.InitialTests.test_above_maximum) ... ok
+test_full_discount (tests.test_discount.InitialTests.test_full_discount) ... ok
+test_normal_discount (tests.test_discount.InitialTests.test_normal_discount) ... ok
+test_zero_percent (tests.test_discount.InitialTests.test_zero_percent) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK

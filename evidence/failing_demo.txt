@@ -1,0 +1,14 @@
+test_required_environment (test_pipeline_demo.PipelineDemo.test_required_environment) ... FAIL
+
+======================================================================
+FAIL: test_required_environment (test_pipeline_demo.PipelineDemo.test_required_environment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Lab14/ci/test_pipeline_demo.py", line 8, in test_required_environment
+    self.assertEqual(os.environ.get("LAB_DEMO_MODE"), "ci",
+AssertionError: None != 'ci' : LAB_DEMO_MODE must be configured for this demo
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (failures=1)
